@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Biometric Breakthrough: My Hands‑On Dive into MATLAB at the IEEE Competition</p>
+            <br>
+            <p>The IEEE competition thrust me into the fast‑moving world of human biometric data collection and analysis, all within the familiar environment of MATLAB. In a few intense days, I moved from theory to practice, testing how software can translate subtle physiological signals into meaningful information. The experience underscored how engineering tools can illuminate the complexities of the human body.</p>
+            <br>
+            <p>Working with MATLAB, I built scripts that captured raw biometric inputs and transformed them into visual representations. The platform’s extensive libraries allowed me to process the data efficiently, highlighting patterns that would be invisible without computational aid. Each step—from data acquisition to analysis—required a blend of careful planning and rapid troubleshooting, mirroring real‑world engineering challenges.</p>
+            <br>
+            <p>The competition format emphasized collaboration and rapid prototyping. While I navigated the technical demands solo, the broader event fostered a sense of community among participants eager to push the boundaries of biomedical engineering. The hands‑on nature of the contest forced me to confront practical issues such as signal noise and data integrity, sharpening my problem‑solving instincts.</p>
+            <br>
+            <p>Beyond the code, the event reminded me why biometric research matters: it bridges the gap between abstract algorithms and tangible health insights. By converting physiological measurements into actionable data, MATLAB becomes a conduit for innovations that could one day improve diagnostics, monitoring, and personalized care.</p>
+            <br>
+            <p>Closing remarks:</p>
+            <p>The experience highlighted the value of connecting technical knowledge with practical application. Through the IEEE competition, participants had an opportunity to explore the potential of MATLAB in collecting and analyzing human biometric data, demonstrating how technology can contribute to a deeper understanding of the human body.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Biometric Bingo: My IEEE MATLAB Marathon</p>
+            <br>
+            <p>I entered an IEEE competition that promised the thrill of collecting and analyzing human biometric data—because nothing says excitement like staring at waveforms of the human body. The event was a perfectly calibrated blend of curiosity, MATLAB scripts, and the ever‑present question of whether my laptop could survive the workload.</p>
+            <br>
+            <p>The competition’s focus was crystal clear: use technology to harvest data from the human form and then wrangle it into something that looks like a result. I spent the first half of the day attaching sensors, checking connections, and reassuring myself that the data would indeed be “human” and not just random noise.</p>
+            <br>
+            <p>MATLAB became my reluctant companion, translating raw signals into graphs that resembled abstract art more than scientific insight. Each command line felt like a polite invitation to the computer to do the heavy lifting while I pretended to understand every statistical nuance.</p>
+            <br>
+            <p>By the end of the experience, I could confirm that the competition delivered exactly what it advertised: a practical environment to apply technical knowledge and a hands‑on session with MATLAB that left my curiosity mildly satisfied and my coffee mug empty.</p>
+            <br>
+            <p>By the end of the experience, one thing was clear: the human body has plenty of data, and MATLAB is more than willing to deal with it. What began as a technical challenge became another reminder that turning complex information into something understandable is no small task. Fortunately, the data did not ask for a break.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
